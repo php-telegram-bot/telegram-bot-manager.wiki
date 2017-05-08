@@ -3,6 +3,16 @@ We try to keep breaking changes to a minimum, but also try to create the best so
 
 Here is a list of BC breaking changes in each version.
 
+## [1.0.0][1.0.0-changelog]
+### Namespace and package name changed
+**Before**
+- Namespace: `NPM\TelegramBotManager`
+- Packagist: `noplanman/telegram-bot-manager`
+
+**After**
+- Namespace: `TelegramBot\TelegramBotManager`
+- Packagist: `php-telegram-bot/telegram-bot-manager`
+
 ## [0.44.0][0.44.0-changelog]
 ### Parameter structure changed
 The structure of the parameter array passed to the `BotManager` constructor has changed.
@@ -32,6 +42,8 @@ $params = [
     ],
 ];
 ```
+
+[1.0.0-changelog]: https://github.com/php-telegram-bot/telegram-bot-manager/blob/master/CHANGELOG.md#100---2017-05-08 "Changelog for 1.0.0"
 
 [0.44.0-changelog]: https://github.com/php-telegram-bot/telegram-bot-manager/blob/master/CHANGELOG.md#0440---2017-05-05 "Changelog for 0.44.0"
 [0.44.0-structure-before]: https://github.com/php-telegram-bot/telegram-bot-manager/tree/0.43.0#set-extra-bot-parameters "Parameter structure before"
