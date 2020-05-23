@@ -41,7 +41,7 @@ BOT_ADMIN=12345
 // src/hook.php
 
 use Dotenv\Dotenv;
-use NPM\TelegramBotManager\BotManager;
+use TelegramBot\TelegramBotManager\BotManager;
 
 require_once __DIR__ . '/../vendor/autoload.php';
 (new Dotenv(__DIR__ . '/..'))->load();
